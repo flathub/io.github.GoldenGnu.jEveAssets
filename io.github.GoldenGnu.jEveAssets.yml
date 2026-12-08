@@ -50,7 +50,7 @@ modules:
     sources:
       - type: archive
         url: https://eve.nikr.net/jeveassets/data.zip
-        sha256: 1552505860d16df529bcf4bd48b44065e59ecea2b679a577c43dfda196f98a2c
+        sha256: df6a296da817b0868109ca2eb64dd3d4dfd144af3402c41c51eaba5af62c6090
         x-checker-data:
           type: rotating-url
           url: https://eve.nikr.net/jeveassets/data.zip
