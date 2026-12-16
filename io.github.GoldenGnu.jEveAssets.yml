@@ -32,8 +32,8 @@ modules:
       - cp -r lib /app/jEveAssets
     sources:
       - type: archive
-        url: https://github.com/GoldenGnu/jeveassets/releases/download/jeveassets-8.2.3/jeveassets-8.2.3.zip
-        sha256: b4b57715032e9560b926cdec86c9457d803d9db4975ccc1935a5309b28b0a935
+        url: https://github.com/GoldenGnu/jeveassets/releases/download/jeveassets-8.2.4/jeveassets-8.2.4.zip
+        sha256: 7e6af0afb92eb4c0a24d81a7e5ac33ea73428ee60969f23e1287ff4bbc2139a8
         x-checker-data:
           type: json
           url: https://api.github.com/repos/GoldenGnu/jeveassets/releases/latest
